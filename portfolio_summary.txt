@@ -1,9 +1,0 @@
-====== STOCKPORTFOLIO SUMMARY ======
-
-AAPL -> 5 shares x $180 = $900
-TSLA -> 2 shares x $250 = $500
-MSFT -> 6 shares x $320 = $1920
-GOOGLE -> 4 shares x $140 = $560
-AMZN -> 7 shares x $130 = $910
-
-Total Investment Value =  $4790
