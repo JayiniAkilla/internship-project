@@ -1,2 +1,0 @@
-
-print("Jayini Akilla")
